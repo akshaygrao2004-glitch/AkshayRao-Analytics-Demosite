@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>This is Akshay Rao Analytics Demo Page</title>
+
+
+  
+</head>
+<body>
+
+<h1>Welcome to Akshay Rao Analytics Practice Site</h1>
+<p>This site is used only for Practicing Google Analytics</p>
+
+<button id="buyBtn">Buy Now</button>
+
+</body>
+</html>
